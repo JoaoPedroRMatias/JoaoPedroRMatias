@@ -39,7 +39,7 @@
 <br>
 </div>
 
-<div>
+<!--<div>
 <h3>Projetos (项目)</h3>
 </div>
 <div>
@@ -57,6 +57,6 @@
     Laravel · Next.js · TypeScript · Redis · WebSockets · MCP
   </small>
 </div>
-
+-->
 
 ##
