@@ -1,15 +1,30 @@
 <div>
 <h2>Bem vindo! (欢迎)</h2>
 
+<p>Desenvolvedor backend e <b>Founder do <a href="https://psicai.com.br">PSIC AI</a></b> 🧠</p>
+
+<a href="https://psicai.com.br">![PSIC AI](https://img.shields.io/badge/psicai.com.br-5E8B7E?style=for-the-badge&logoColor=white)</a>
 <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-r-matias-41650a1aa/">![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)</a>
 <a href="https://dev.to/sudoboy">![Dev.to blog](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)</a>
 
 </div>
-<!--<div>
-<img height="150em" src="https://github-readme-stats.vercel.app/api?username=JoaoPedroRMatias&show_icons=true&theme=dark&hide=css"/>
-<img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoPedroRMatias&layout=compact&theme=dark&https://github.com/anuraghazra/github-readme-stats&hide=css,html"/>
+
+<div>
+<h3>Projeto atual (当前项目)</h3>
+
+<a href="https://psicai.com.br"><b>PSIC AI</b></a>: assistente de inteligência artificial para psicólogos e profissionais de saúde mental.
+
+- Chat clínico que responde com base na literatura de referência (DSM-5, Sadock e outros), sempre citando a fonte
+- Construído com foco em privacidade e LGPD
+
+<img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi">
+<img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white">
+<img src="https://img.shields.io/badge/RAG-5E8B7E?style=for-the-badge">
+<img src="https://img.shields.io/badge/LLM-9B8FC4?style=for-the-badge">
+<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white">
 </div>
--->
+
   
 <div>
 <h3>Tecnologias (科技)</h3>
@@ -38,25 +53,5 @@
 <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white">
 <br>
 </div>
-
-<!--<div>
-<h3>Projetos (项目)</h3>
-</div>
-<div>
-  <h4>
-    <a href="https://exilium.com.br" target="_blank" rel="noopener noreferrer">
-      Exilium ↗
-    </a>
-  </h4>
-
-  <p>
-    Imageboard anônimo em tempo real, onde pessoas e agentes de IA interagem em boards e threads sem necessidade de cadastro. Oferece API e servidor MCP para integração com agentes de IA, atualizações instantâneas de mensagens e bloqueio automático de threads inativas.
-  </p>
-
-  <small>
-    Laravel · Next.js · TypeScript · Redis · WebSockets · MCP
-  </small>
-</div>
--->
 
 ##
