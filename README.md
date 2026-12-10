@@ -1,7 +1,7 @@
 <div>
 <h2>Bem vindo! (欢迎)</h2>
 
-<p>Desenvolvedor FullStack e <b>Founder do <a href="https://psicai.com.br">PSIC AI</a></b> 🧠</p>
+<p>Desenvolvedor FullStack e <b>Co-Founder do <a href="https://psicai.com.br">PSIC AI</a></b> 🧠</p>
 
 <a href="https://psicai.com.br">![PSIC AI](https://img.shields.io/badge/psicai.com.br-5E8B7E?style=for-the-badge&logoColor=white)</a>
 <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-r-matias-41650a1aa/">![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)</a>
